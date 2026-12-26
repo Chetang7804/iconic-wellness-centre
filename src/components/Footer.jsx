@@ -84,28 +84,8 @@ export const Footer = () => {
                 Copyright &copy; <span>{siteData.brand.name}</span>
               </span>
             </div>
-            <div className="col-md text-center small mt-auto mb-0 md:text-right">
-              <div className="o_brand_promotion">
-                Powered by{' '}
-                <strong>
-                  <a
-                    target="_blank"
-                    rel="noreferrer"
-                    href="http://www.odoo.com?utm_source=db&utm_medium=website"
-                  >
-                    Odoo
-                  </a>
-                </strong>{' '}
-                - Create a{' '}
-                <a
-                  target="_blank"
-                  rel="noreferrer"
-                  href="http://www.odoo.com/app/website?utm_source=db&utm_medium=website"
-                >
-                  free website
-                </a>
-              </div>
-            </div>
+            
+        
           </div>
         </div>
       </div>
