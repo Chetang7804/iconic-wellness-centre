@@ -3,7 +3,6 @@ export const siteData = {
     name: 'Iconic wellness Centre',
     heroTitle: 'Iconic Spa & Wellness Centre',
     logoUrl: '/assets/images/logo.png',
-    faviconUrl: '/assets/images/favicon.ico',
     phone: '96854 31567',
     phoneHref: 'tel:96854 31567',
     drawerPhoneHref: 'tel: 96854 31567',
